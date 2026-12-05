@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="API Configuration"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etBaseUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Base URL (e.g. https://api.example.com/endpoint)"
+            android:inputType="textUri" />
+
+        <EditText
+            android:id="@+id/etApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="API Key"
+            android:inputType="textPassword"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/etParamName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Parameter Name (e.g. query)"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/etQueryValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Value to Lookup"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnFetch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fetch Data"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Response will appear here..."
+            android:textIsSelectable="true"
+            android:fontFamily="monospace"/>
+
+    </LinearLayout>
+</ScrollView>
