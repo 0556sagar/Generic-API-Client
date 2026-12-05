@@ -23,29 +23,7 @@
             android:layout_height="wrap_content"
             android:hint="Base URL (e.g. https://api.example.com/endpoint)"
             android:inputType="textUri" />
-
-        <EditText
-            android:id="@+id/etApiKey"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="API Key"
-            android:inputType="textPassword"
-            android:layout_marginTop="8dp"/>
-
-        <EditText
-            android:id="@+id/etParamName"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Parameter Name (e.g. query)"
-            android:layout_marginTop="8dp"/>
-
-        <EditText
-            android:id="@+id/etQueryValue"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Value to Lookup"
-            android:layout_marginTop="8dp"/>
-
+        
         <Button
             android:id="@+id/btnFetch"
             android:layout_width="match_parent"
